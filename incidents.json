@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1771782708351,
+    "timestamp": "2026-02-22T23:21:48",
+    "type": "CONGESTION_FORECAST",
+    "details": {
+      "alert": "\ud83d\udcc8 Congestion rising \u2014 Gate A may saturate in ~60 sec",
+      "prediction": 41.5
+    }
+  }
+]

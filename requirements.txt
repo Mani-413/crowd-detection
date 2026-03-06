@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+opencv-python
+ultralytics
+numpy
+motor
+python-multipart
+sounddevice
+librosa
+scipy
+deep-sort-realtime
+python-dotenv
+twilio
+sendgrid
+torch
+torchvision

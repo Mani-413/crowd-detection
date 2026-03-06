@@ -1,0 +1,7 @@
+Running Detection Diagnostic...
+Model loaded: True
+Testing on video: uploads\1771686174_videoplayback.1771609550697.publer.com.mp4
+Detection Success: 38 people found.
+Confidence Threshold used: 0.25
+Device used: cpu
+Output image saved to diagnostic_output.jpg
